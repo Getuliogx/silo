@@ -1,0 +1,34 @@
+Juliette Nichols|Engenheira brilhante e obstinada, criada nos níveis inferiores do Silo e peça central da história.
+Bernard Holland|Chefe de TI calculista e controlador, uma das figuras mais poderosas e perigosas do Silo.
+Sheriff Holston Becker|Xerife respeitado do Silo, marcado pelas escolhas da esposa e pelo peso da verdade.
+Allison Becker|Esposa de Holston, curiosa e determinada, cujo questionamento dá início aos grandes acontecimentos.
+Martha Walker|Mentora de Juliette, engenheira experiente e reclusa, essencial para as soluções técnicas.
+Shirley Campbell|Mecânica forte, leal e impulsiva dos níveis inferiores, muito próxima de Juliette.
+Knox|Líder respeitado da Mecânica, firme, direto e protetor das pessoas de baixo.
+Robert Sims|Agente de confiança do poder central do Silo, observador, frio e sempre em posição de vantagem.
+Camille Sims|Esposa de Sims, inteligente e ambiciosa, com presença crescente nos bastidores do poder.
+Paul Billings|Delegado correto e metódico, dividido entre o dever, a lei e a consciência.
+Dr. Pete Nichols|Pai de Juliette, médico do Silo, emocionalmente complexo e ligado ao passado dela.
+George Wilkins|Amor do passado de Juliette, curioso e ousado, ligado a segredos importantes do Silo.
+Lukas Kyle|Morador fascinado por estrelas e mistérios proibidos, envolvido nos eventos centrais do Silo.
+Judge Mary Meadows|Juíza influente e enigmática, com ligação direta às decisões mais perigosas do Silo.
+Deputy Hank|Policial do Silo, figura secundária da segurança e do dia a dia da delegacia.
+Patrick Kennedy|Morador do setor de suprimentos e do mercado negro, útil quando o assunto é conseguir informação.
+Carla McLain|Ex-esposa de Martha Walker, importante no lado emocional da história de Walker.
+Ruth Jahns|Prefeita veterana do Silo, respeitada e mais humana do que muita gente no poder.
+Marnes|Vice-prefeito leal e afetuoso, figura querida nas primeiras fases da trama.
+Amundsen|Figura ligada à segurança e à intimidação, associado à força do poder central.
+Sandy|Funcionária da delegacia, ligada ao cotidiano da segurança no Silo.
+Kathryn|Figura associada à esfera administrativa e às conversas de bastidor do Silo.
+Solo|Sobrevivente misterioso encontrado fora do ambiente comum do Silo, cercado de segredos e tensão.
+Jimmy Conroy / Solo|Homem isolado e enigmático, com passado traumático e papel importante na expansão da história.
+Helen|Personagem associada ao passado e às revelações ligadas ao novo ambiente que Juliette encontra.
+Audrey|Figura ligada ao grupo e ao passado do ambiente externo descoberto por Juliette.
+Russell|Personagem relacionado às descobertas fora do núcleo principal do Silo e às tensões de sobrevivência.
+Rick Amundsen|Agente de segurança duro e intimidador, usado para pressão e controle.
+Doris|Moradora ligada à vida comum do Silo e às reações da população aos acontecimentos.
+Gloria Hildebrandt|Ex-funcionária da área médica, ligada a memórias e segredos importantes do Silo.
+Dr. Nichols|Médico respeitado e pai de Juliette, tentando equilibrar dever, culpa e afeto.
+Mayor Jahns|Prefeita experiente, prática e fundamental nas mudanças de liderança no Silo.
+Holston Becker|Xerife sério e íntegro, puxado para o centro do mistério por escolhas pessoais e políticas.
+Judicial Raiders|Grupo de agentes de intervenção ligado ao poder do Silo, usado para repressão e intimidação.

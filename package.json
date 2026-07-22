@@ -1,0 +1,15 @@
+{
+  "name": "silo-random-chat",
+  "version": "1.0.0",
+  "description": "API simples para sortear personagens da série Silo no StreamElements",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
